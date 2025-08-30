@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fillora - Job Application Automation</title>
+  
+  <!-- Local Tailwind CSS -->
+  <link rel="stylesheet" href="styles/tailwind.css">
+  
+  <!-- Chrome Extension Specific Styles -->
+  <link rel="stylesheet" href="styles/popup.css">
+</head>
+<body>
+  <!-- Loading State -->
+  <div id="popup-loading" class="popup-loading">
+    <div class="spinner"></div>
+    <span>Loading Fillora...</span>
+  </div>
+  
+  <!-- Main App Container -->
+  <div id="app" class="hidden">
+    <!-- React App will be mounted here -->
+  </div>
+  
+  <!-- Chrome Extension Bridge -->
+  <script src="chrome-bridge.js"></script>
+  
+  <!-- Local React Bundle -->
+  <script src="lib/react-bundle.js"></script>
+  
+  <!-- Main App Script -->
+  <script src="popup.js"></script>
+</body>
+</html> 

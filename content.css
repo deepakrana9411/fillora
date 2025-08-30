@@ -1,0 +1,116 @@
+/* Fillora Content Script Styles */
+/* Styles for the Fillora integration button and elements */
+
+.fillora-integration-btn {
+  /* Base button styles */
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: linear-gradient(135deg, #3D3BFF 0%, #4E9FFF 100%);
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-left: 12px;
+  box-shadow: 0 2px 8px rgba(61, 59, 255, 0.3);
+  transition: all 0.2s ease;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+  text-decoration: none;
+  line-height: 1;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+
+.fillora-integration-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(61, 59, 255, 0.4);
+  background: linear-gradient(135deg, #2F2DAA 0%, #3D8FEF 100%);
+}
+
+.fillora-integration-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 4px rgba(61, 59, 255, 0.3);
+}
+
+.fillora-integration-btn:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(61, 59, 255, 0.3);
+}
+
+/* Fillora button icon */
+.fillora-integration-btn .fillora-icon {
+  font-size: 16px;
+  line-height: 1;
+}
+
+/* Fillora button text */
+.fillora-integration-btn .fillora-text {
+  font-weight: 500;
+  letter-spacing: 0.025em;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .fillora-integration-btn {
+    padding: 6px 12px;
+    font-size: 12px;
+    margin-left: 8px;
+  }
+  
+  .fillora-integration-btn .fillora-icon {
+    font-size: 14px;
+  }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  .fillora-integration-btn {
+    background: linear-gradient(135deg, #4E9FFF 0%, #3D3BFF 100%);
+    box-shadow: 0 2px 8px rgba(78, 159, 255, 0.3);
+  }
+  
+  .fillora-integration-btn:hover {
+    background: linear-gradient(135deg, #3D8FEF 0%, #2F2DAA 100%);
+    box-shadow: 0 4px 12px rgba(78, 159, 255, 0.4);
+  }
+}
+
+/* Animation for button appearance */
+@keyframes filloraFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fillora-integration-btn {
+  animation: filloraFadeIn 0.3s ease-out;
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  .fillora-integration-btn {
+    border: 2px solid #000;
+    background: #3D3BFF;
+    color: #fff;
+  }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  .fillora-integration-btn {
+    transition: none;
+    animation: none;
+  }
+  
+  .fillora-integration-btn:hover {
+    transform: none;
+  }
+}
